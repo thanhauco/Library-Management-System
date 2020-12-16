@@ -155,3 +155,9 @@ This project is licensed under the MIT License.
 <!-- Updated: December 2020 -->
 <!-- Migration from legacy repo -->
 <!-- Migration from legacy repo -->
+
+## New Features (Late 2020)
+- Book Recommendation Engine
+- Analytics & Reporting Dashboard
+- System Health Monitoring
+- User Ratings & Reviews
