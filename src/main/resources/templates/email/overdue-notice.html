@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Overdue Book Notice</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+</head>
+<body style="font-family: Arial, sans-serif;">
+    <div style="background-color: #fff3cd; padding: 20px; border: 1px solid #ffeeba;">
+        <h1 style="color: #856404;">Overdue Book Notice</h1>
+        <p>Dear <span th:text="${name}">User</span>,</p>
+        <p>This is a reminder that the following book is overdue:</p>
+        <b style="font-size: 1.2em;" th:text="${bookTitle}">Book Title</b>
+        <p>Due Date: <span th:text="${dueDate}">2021-01-01</span></p>
+        <p>Please return it as soon as possible to avoid further fines.</p>
+        <br/>
+        <p>Best regards,</p>
+        <p>The Library Team</p>
+    </div>
+</body>
+</html>
